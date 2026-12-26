@@ -1,0 +1,6 @@
+Before writing the specification, I'd like to conduct a proper comparative architectural study of:
+- Rattle
+- Blood
+- LLVM
+- MLIR
+Not to copy any of them, but to understand
