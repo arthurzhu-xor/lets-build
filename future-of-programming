@@ -1,0 +1,59 @@
+                    ┌──────────────────────────────┐
+                    │      Multiple Frontends      │
+                    ├──────────────┬───────────────┤
+                    │ Productivity │    Systems    │
+                    │   Language   │   Language    │
+                    ├──────────────┼───────────────┤
+                    │   Formal     │    Domain-    │
+                    │   Language   │ Specific Lang │
+                    └──────────────┴───────────────┘
+                                │
+                                ▼
+                    ┌──────────────────────────────┐
+                    │       Universal Typed IR     │
+                    ├──────────────────────────────┤
+                    │ Types                        │
+                    │ Ownership                    │
+                    │ Effects                      │
+                    │ Contracts                    │
+                    │ Invariants                   │
+                    └──────────────────────────────┘
+                                │
+                                ▼
+                    ┌──────────────────────────────┐
+                    │  Common Optimizer & Proof    │
+                    │           Engine             │
+                    ├──────────────────────────────┤
+                    │ Optimization                 │
+                    │ SMT Solving                  │
+                    │ Theorem Proving              │
+                    └──────────────────────────────┘
+                                │
+                                ▼
+                    ┌──────────────────────────────┐
+                    │ Trusted Execution &          │
+                    │ Verification                 │
+                    └──────────────────────────────┘
+
+
+
+
+Mermaid:
+flowchart TD
+    A1[Productivity Language]
+    A2[Systems Language]
+    A3[Formal Language]
+    A4[Domain-Specific Language]
+
+    A1 --> B
+    A2 --> B
+    A3 --> B
+    A4 --> B
+
+    B[Universal Typed IR<br/>Types · Ownership · Effects<br/>Contracts · Invariants]
+
+    B --> C
+
+    C[Common Optimizer & Proof Engine<br/>Optimization · SMT Solving<br/>Theorem Proving]
+
+    C --> D[Trusted Execution & Verification]
