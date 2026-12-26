@@ -1,0 +1,5 @@
+The Principle of Graduated Guarantees
+The Main IR must support programs across the full spectrum of programming guarantees, from minimally constrained low-level computation to extensively verified high-level computation.
+Guarantees must be independently expressible, composable, inferable and verifiable.
+The IR must distinguish between declared, assumed, checked, inferred and formally proven properties.
+Stronger guarantees should not require abandoning the expressive capabilities of the underlying computational model.
